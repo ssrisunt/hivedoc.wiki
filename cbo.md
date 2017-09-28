@@ -1,0 +1,1 @@
+[CBO](https://hortonworks.com/blog/cost-based-optimizer-makes-apache-hive-0-14-more-than-2-5x-faster/)
